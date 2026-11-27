@@ -42,8 +42,6 @@ uol.com.br##.mod-hibrido-consumo-rapido.clearfix.area-default
 usatoday.com##.sp_veil1569596165365
 usatoday.com###sp_message_panel_id1569596165365
 usatoday.com##.sp_message_panel1569596165365
-usatoday.com##.sp_veil*
-usatoday.com##.sp_message_title*
 usatoday.com##.sp_veil1569596201069
 usatoday.com###sp_message_panel_id1569596201069
 usatoday.com##.sp_message_panel1569596201069
@@ -100,7 +98,6 @@ uol.com.br##.mod-horizontal.area-entretenimento
 uol.com.br##.bannersticky-top.ignore-header
 uol.com.br##.bannersticky-wrapper
 uol.com.br##.bannersticky-base
-*.uol.com.br##.col-xs-8.col-lg-3.col-md-3.col-sm-3.col-xs-24.share-sticky
 ||vitrines.globo.com/vitrine/shop/5/g1/home.html?&url=null&ss=g1/home&sps=5&sts=5&color_text=C4170C
 ||buy.tinypass.com/checkout/offer/show?displayMode=modal&templateId=OTOEXQ21CN1T&offerId=OF414Y7XS5EU&formNameByTermId=%7B%7D&showCloseButton=false&experienceId=EXH3A4CDOUTP&iframeId=offer-0-vKFUe&url=https%3A%2F%2Fwww.businessinsider.com%2Fnew-nintendo-switch-model-larger-battery-2019-7&parentDualScreenLeft=0&parentDualScreenTop=23&parentWidth=1680&parentHeight=945&parentOuterHeight=1027&aid=B6sIXKLiin&pianoIdUrl=https%3A%2F%2Fid.tinypass.com%2Fid%2F&userProvider=piano_id&userToken=&customCookies=%7B%7D&hasLoginRequiredCallback=true&width=1680&_qh=2230327309
 ||audioglobo.globo.com/widget/widget.html?audio=273201&podcast=702&color=C4170C
@@ -109,7 +106,7 @@ uol.com.br##.full.moduloBanner.banner
 uol.com.br##.webalert_container
 economia.uol.com.br##.title-sponsor.fixed
 valor.globo.com###detecta-adblock
-br.investing.com##.allow-notifications-popup.type-1
+! br.investing.com##.allow-notifications-popup.type-1
 noticias.uol.com.br##.title-sponsor.fixed
 uol.com.br##.cardAd
 uol.com.br##.webalert_container.webalert_show_confirmation_message.webalert_load_onscroll.webalert_container_show
